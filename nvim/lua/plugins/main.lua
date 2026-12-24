@@ -122,7 +122,6 @@ require("lazy").setup({
             "echasnovski/mini.nvim",
             version = false,
             config = function()
-                require("mini.completion").setup()
                 require("mini.icons").setup()
                 require("mini.snippets").setup()
                 require("mini.surround").setup()
@@ -217,7 +216,10 @@ require("lazy").setup({
                         enabled = true,
                         show_with_menu = true
                     }
-                }
+                },
+                keymap = {
+                    preset = "super-tab"
+                },
             }
         },
         {
