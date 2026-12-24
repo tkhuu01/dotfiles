@@ -17,4 +17,4 @@ opt.foldlevel = 100
 opt.visualbell = true
 opt.wildmode = { "longest", "list", "full" }
 opt.diffopt:append("algorithm:patience")
-opt.listchars = { tab = "> ", lead = "·", trail = "-", extends = ">", precedes = "<", nbsp = "+" }
+opt.listchars = { tab = "> ", trail = "-", extends = ">", precedes = "<", nbsp = "+" }
