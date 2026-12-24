@@ -15,9 +15,35 @@ return {
         },
     },
     { "LazyVim/LazyVim", opts = { colorscheme = "gruvbox" } },
+    { "akinsho/bufferline.nvim", enabled = false },
     {
         "nvim-lualine/lualine.nvim",
-        opts = { options = { component_separators = "", section_separators = "" } },
+        opts = {
+            options = { component_separators = "", section_separators = "" },
+            sections = {
+                lualine_x = {
+                    {
+                        "diff",
+                        symbols = {
+                            added = LazyVim.config.icons.git.added,
+                            modified = LazyVim.config.icons.git.modified,
+                        },
+                        source = function()
+                            local git = vim.b.gitsigns_status_dict
+                            if git then
+                                return {
+                                    added = git.added,
+                                    modified = git.changed,
+                                    removed = 0,
+                                }
+                            end
+                        end,
+                    },
+                },
+                lualine_z = {},
+            },
+            inactive_sections = { lualine_z = {} },
+        },
     },
     {
         "rachartier/tiny-inline-diagnostic.nvim",
