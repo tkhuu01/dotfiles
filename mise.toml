@@ -49,6 +49,7 @@ bash = true
 "~/.config/nvim/init.lua" = "~/dotfiles/nvim/init.lua"
 "~/.config/nvim/lua" = "~/dotfiles/nvim/lua"
 "~/.config/nvim/lazy-lock.json" = "~/dotfiles/nvim/lazy-lock.json"
+"~/.config/nvim/lazyvim.json" = "~/dotfiles/nvim/lazyvim.json"
 
 "~/.config/mise/config.toml" = "~/dotfiles/mise.toml"
 
