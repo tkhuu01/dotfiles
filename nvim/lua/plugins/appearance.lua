@@ -2,10 +2,9 @@ return {
     {
         "ellisonleao/gruvbox.nvim",
         opts = {
-            -- Gruvbox uses overrides; the previous on_colors/on_highlights callbacks
-            -- belonged to another theme and were not applied.
             overrides = {
-                Comment = { fg = "#7dcfff" },
+                Comment = { fg = "#a89984" },
+                LspInlayHint = { fg = "#7dcfff", italic = true },
                 WinSeparator = { fg = "#83a598" },
                 LineNrAbove = { fg = "#878787" },
                 LineNr = { fg = "#D3D3D3" },
